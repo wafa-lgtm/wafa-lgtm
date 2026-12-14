@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+  <title id="t">Wafaa lgtm, computer science engineering student, founder of Sudaym</title>
+  <rect width="1200" height="300" rx="16" fill="#12232e"/>
+  <rect x="72" y="84" width="6" height="132" rx="3" fill="#4fb3a5"/>
+  <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+    <text x="108" y="140" font-size="64" font-weight="700" fill="#f4f7f8">Wafaa lgtm</text>
+    <text x="108" y="204" font-size="32" fill="#b4c7cf">Computer science engineering student · Founder of Sudaym</text>
+  </g>
+</svg>
