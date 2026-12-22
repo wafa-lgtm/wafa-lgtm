@@ -6,37 +6,57 @@ I am Wafaa Berbache, a third-year computer science engineering student at the Un
 
 ## Selected projects
 
-### [Pocket Scanner](https://github.com/wafa-lgtm/pocket-scanner) · [open the app](https://wafa-lgtm.github.io/pocket-scanner/)
-
-<img src="https://raw.githubusercontent.com/wafa-lgtm/pocket-scanner/main/docs/screenshots/home.png" align="right" width="150" alt="Pocket Scanner home screen">
-
-Scan and convert documents in the browser, without uploading them to a processing server. It finds the page, straightens it, removes shadows, and saves to PDF, Word or JPG.
-
-*JavaScript, Canvas, IndexedDB, WebRTC*
-
-### [DIS exam revision](https://github.com/wafa-lgtm/dis-exam-revision) · [open the site](https://wafa-lgtm.github.io/dis-exam-revision/)
-
-A revision site for distributed systems with a code lab. Students write Java or C, then run a server and a client side by side on a simulated network. Automatic tests check each of the 14 missions.
-
-*JavaScript, parsing, interpreters, networking*
-
-### [Wordtrail](https://github.com/wafa-lgtm/wordtrail) · [open the app](https://wafa-lgtm.github.io/wordtrail/)
-
-IELTS vocabulary practice from B2 to C1, with levels, games, recorded voices and spaced review. It works offline.
-
-*JavaScript, service worker, Python for audio*
-
-<br clear="right">
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="images/academy.png" alt="Cyber Security Academy screenshot"><br>
+<b>Cyber Security Academy</b> · not public yet<br>
+80 beginner lessons with a simulated Linux terminal, a code playground and games.<br>
+<sub>JavaScript, Web Workers, Pyodide, Playwright</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://wafa-lgtm.github.io/dis-exam-revision/"><img src="images/dis.png" alt="Distributed information systems revision screenshot"></a><br>
+<b><a href="https://github.com/wafa-lgtm/dis-exam-revision">Distributed information systems revision</a></b> · <a href="https://wafa-lgtm.github.io/dis-exam-revision/">open it</a><br>
+Write Java or C, then run a server and a client side by side on a simulated network. Tests check each of the 14 missions.<br>
+<sub>JavaScript, parsing, interpreters, networking</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://wafa-lgtm.github.io/wordtrail/"><img src="images/wordtrail.png" alt="Wordtrail, IELTS practice screenshot"></a><br>
+<b><a href="https://github.com/wafa-lgtm/wordtrail">Wordtrail, IELTS practice</a></b> · <a href="https://wafa-lgtm.github.io/wordtrail/">open it</a><br>
+Vocabulary from B2 to C1, with levels, games, recorded voices and spaced review. Works offline.<br>
+<sub>JavaScript, service worker, Python for audio</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://wafa-lgtm.github.io/swing-exam-revision/"><img src="images/swing.png" alt="Java Swing revision screenshot"></a><br>
+<b><a href="https://github.com/wafa-lgtm/swing-exam-revision">Java Swing revision</a></b> · <a href="https://wafa-lgtm.github.io/swing-exam-revision/">open it</a><br>
+Lessons, flashcards and code exercises for the Swing lab exam. Wrong answers come back until you know them.<br>
+<sub>JavaScript, service worker</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://wafa-lgtm.github.io/pocket-scanner/"><img src="images/pocket-scanner.png" alt="Pocket Scanner screenshot"></a><br>
+<b><a href="https://github.com/wafa-lgtm/pocket-scanner">Pocket Scanner</a></b> · <a href="https://wafa-lgtm.github.io/pocket-scanner/">open it</a><br>
+Scan and convert documents without uploading them to a processing server. Saves to PDF, Word or JPG.<br>
+<sub>JavaScript, Canvas, IndexedDB, WebRTC</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://wafa-lgtm.github.io/ais-exam-revision/"><img src="images/ais.png" alt="Information systems revision screenshot"></a><br>
+<b><a href="https://github.com/wafa-lgtm/ais-exam-revision">Information systems revision</a></b> · <a href="https://wafa-lgtm.github.io/ais-exam-revision/">open it</a><br>
+136 questions that explain every option, not just the right one, with diagrams to draw and compare.<br>
+<sub>JavaScript, SVG</sub>
+</td>
+</tr>
+</table>
 
 ### More work
 
 | Project | What it does | Built with |
 |---|---|---|
-| **Cyber Security Academy** (not public yet) | 80 beginner lessons with a simulated Linux terminal, code playground and games | JavaScript, Web Workers, Pyodide |
 | **MoallemGrade** (not public yet) | Arabic desktop app that moves handwritten marks into teachers' Excel files | Python, Flask, Cloudflare Workers |
 | [French e-invoicing check](https://github.com/wafa-lgtm/odoo-l10n-fr-einvoice-check) | Read-only Odoo module that lists what would block electronic invoices | Python, Odoo |
-| [AIS revision](https://github.com/wafa-lgtm/ais-exam-revision) · [open](https://wafa-lgtm.github.io/ais-exam-revision/) | 136 explained questions on information systems | JavaScript |
-| [Java Swing revision](https://github.com/wafa-lgtm/swing-exam-revision) · [open](https://wafa-lgtm.github.io/swing-exam-revision/) | Exercises for the Swing lab exam | JavaScript |
 
 ## How I work
 
