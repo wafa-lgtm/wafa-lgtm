@@ -1,6 +1,8 @@
-<img src="header.svg" alt="Wafaa lgtm, computer science engineering student, founder of Sudaym" width="100%">
+<img src="banner.png" alt="Wafaa Berbache, computer science engineering student at the University of Algiers 1, with screenshots of three of the projects below" width="100%">
 
-I am a computer science student at the University of Algiers 1 and the founder of **Sudaym**. I start from problems I see around me: revising for an exam, scanning a document, or helping a teacher enter marks. Then I turn them into software people can open and use.
+I am Wafaa Berbache, a third-year computer science engineering student at the University of Algiers 1 and the founder of **Sudaym**. I start from problems I see around me: revising for an exam, scanning a document, or helping a teacher enter marks. Then I turn them into software people can open and use.
+
+[LinkedIn](https://www.linkedin.com/in/wafa-berbache-601b283a9/)
 
 ## Selected projects
 
@@ -43,7 +45,7 @@ IELTS vocabulary practice from B2 to C1, with levels, games, recorded voices and
 3. **Test it.** MoallemGrade has 166 passing tests, and Wordtrail checks its own content and learning rules.
 4. **Improve it through use.** Running MoallemGrade outside development showed a firewall blocking phone uploads and hidden error messages. Both were fixed.
 
-Several of these projects were built with AI assistance (Claude).
+My part is finding the problem, working out the solution and testing the result. Several of these projects were built with AI assistance (Claude).
 
 ## Technical skills
 
@@ -61,6 +63,6 @@ Educational software, web engineering, business systems, networking and cybersec
 
 ## Education and activities
 
-- **University of Algiers 1:** computer science, third year (L3 ISIL)
+- **University of Algiers 1:** computer science engineering, third year (L3 ISIL)
 - **Study tools for classmates:** revision sites for distributed systems, information systems and Java Swing
 - **Sudaym:** founder
