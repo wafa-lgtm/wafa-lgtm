@@ -66,7 +66,7 @@ Scan and convert documents without uploading them to a processing server. Saves 
 3. **Test it.** MoallemGrade has 166 passing tests, and Wordtrail checks its own content and learning rules.
 4. **Improve it through use.** Running MoallemGrade outside development showed a firewall blocking phone uploads and hidden error messages. Both were fixed.
 
-My part is finding the problem, working out the solution and testing the result. Several of these projects were built with AI assistance (Claude).
+My part is finding the problem, working out the solution and testing the result. Several of these projects were built with AI assistance.
 
 ## Technical skills
 
