@@ -29,10 +29,10 @@ Vocabulary from B2 to C1, with levels, games, recorded voices and spaced review.
 <sub>JavaScript, service worker, Python for audio</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://wafa-lgtm.github.io/swing-exam-revision/"><img src="images/swing.png" alt="Java Swing revision screenshot"></a><br>
-<b><a href="https://github.com/wafa-lgtm/swing-exam-revision">Java Swing revision</a></b> · <a href="https://wafa-lgtm.github.io/swing-exam-revision/">open it</a><br>
-Lessons, flashcards and code exercises for the Swing lab exam. Wrong answers come back until you know them.<br>
-<sub>JavaScript, service worker</sub>
+<img src="images/web-dev.png" alt="Advanced web development revision screenshot"><br>
+<b>Advanced web development revision</b> · not public yet<br>
+JavaScript, jQuery, AJAX and PHP explained in short steps, with hints and solutions hidden until you try.<br>
+<sub>HTML, CSS, JavaScript, PHP, MySQL</sub>
 </td>
 </tr>
 <tr>
@@ -56,6 +56,7 @@ Scan and convert documents without uploading them to a processing server. Saves 
 | Project | What it does | Built with |
 |---|---|---|
 | **MoallemGrade** (not public yet) | Arabic desktop app that moves handwritten marks into teachers' Excel files | Python, Flask, Cloudflare Workers |
+| [Java Swing revision](https://github.com/wafa-lgtm/swing-exam-revision) · [open](https://wafa-lgtm.github.io/swing-exam-revision/) | Lessons, flashcards and code exercises for the Swing lab exam | JavaScript |
 | [French e-invoicing check](https://github.com/wafa-lgtm/odoo-l10n-fr-einvoice-check) | Read-only Odoo module that lists what would block electronic invoices | Python, Odoo |
 
 ## How I work
@@ -84,5 +85,5 @@ Educational software, web engineering, business systems, networking and cybersec
 ## Education and activities
 
 - **University of Algiers 1:** computer science engineering, third year (L3 ISIL)
-- **Study tools for classmates:** revision sites for distributed systems, information systems and Java Swing
+- **Study tools for classmates:** revision sites for distributed systems, web development, information systems and Java Swing
 - **Sudaym:** founder
