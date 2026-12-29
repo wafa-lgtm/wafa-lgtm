@@ -11,11 +11,15 @@ I am Wafaa Berbache, a front-end developer. I build interactive websites, Odoo i
 - **Learning platforms:** simulators, code labs and games that teach by doing.
 - **AI integrations:** adding AI where it saves people time.
 
-## For businesses
+## Delivered to clients
+
+- **Invoicing web app** (private, built in a team): customers, products, invoices and payments in one place. My work includes invoices printed in Arabic, French and English, PDF export, sign-in and encrypted backups. <sub>Flutter, Go, PostgreSQL</sub>
+- **Two Odoo integrations**, including [recurring invoicing](https://github.com/wafa-lgtm/custom_contract_analytic), which puts each contract's analytic account on its invoices automatically so a company can follow revenue per contract. <sub>Python, Odoo 18</sub>
+
+## Tools you can try
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Recurring invoicing for Odoo](https://github.com/wafa-lgtm/custom_contract_analytic) · **client project** | Puts each contract's analytic account on its invoices automatically, so a company can follow revenue per contract | Python, Odoo 18 |
 | [French e-invoicing check](https://github.com/wafa-lgtm/odoo-l10n-fr-einvoice-check) | Finds what would block electronic invoices, without changing any data | Python, Odoo 18 and 19 |
 | [Pocket Scanner](https://github.com/wafa-lgtm/pocket-scanner) · [open](https://wafa-lgtm.github.io/pocket-scanner/) | Scans and converts documents without uploading them to a processing server | JavaScript, Canvas, WebRTC |
 | [Wedding invitation](https://github.com/wafa-lgtm/invitation) · [open](https://wedding-invitation-doussas.web.app/) | An interactive mini-site for a wedding | Web, Firebase |
@@ -82,9 +86,9 @@ Several of these projects were built with AI assistance. My part is finding the 
 | Area | Used in my projects |
 |---|---|
 | Front end | JavaScript, TypeScript, React, HTML, CSS, Canvas, 3D and animation |
-| Web apps | Offline apps, IndexedDB, Web Workers, WebRTC |
+| Apps | Flutter, offline web apps, IndexedDB, Web Workers, WebRTC |
 | Business software | Odoo modules in Python |
-| Back end | Flask, Cloudflare Workers, Firebase, PHP and MySQL |
+| Back end | Go, PostgreSQL, Flask, Cloudflare Workers, Firebase, PHP and MySQL |
 | Testing and delivery | Playwright, pytest, GitHub Actions, GitHub Pages |
 
 I founded **Sudaym** and study computer science engineering at the University of Algiers 1.
