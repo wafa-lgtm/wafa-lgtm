@@ -1,4 +1,4 @@
-<img src="banner.png" alt="Wafaa Berbache, front-end developer: interactive websites, Odoo and AI, with screenshots of three of the projects below" width="100%">
+<img src="banner-front-end.png" alt="Wafaa Berbache, front-end developer: interactive websites, Odoo and AI, with screenshots of three of the projects below" width="100%">
 
 I am Wafaa Berbache, a front-end developer. I build interactive websites, Odoo integrations and tools that make difficult subjects easy to learn. I enjoy networking, cybersecurity and AI integrations, and I like turning a real problem into something people can open and use.
 
