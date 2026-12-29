@@ -1,24 +1,40 @@
-<img src="banner.png" alt="Wafaa Berbache, computer science engineering student at the University of Algiers 1, with screenshots of three of the projects below" width="100%">
+<img src="banner.png" alt="Wafaa Berbache, front-end developer: interactive websites, Odoo and AI, with screenshots of three of the projects below" width="100%">
 
-I am Wafaa Berbache, a third-year computer science engineering student at the University of Algiers 1 and the founder of **Sudaym**. I start from problems I see around me: revising for an exam, scanning a document, or helping a teacher enter marks. Then I turn them into software people can open and use.
+I am Wafaa Berbache, a front-end developer. I build interactive websites, Odoo integrations and tools that make difficult subjects easy to learn. I enjoy networking, cybersecurity and AI integrations, and I like turning a real problem into something people can open and use.
 
 [LinkedIn](https://www.linkedin.com/in/wafa-berbache-601b283a9/)
 
-## Selected projects
+## What I do
+
+- **Interactive websites:** brand sites with animation and 3D, designed for phones first, in Arabic, French and English. My brand concepts are private; ask me for a preview.
+- **Odoo integrations:** custom modules for invoicing, contracts and accounting.
+- **Learning platforms:** simulators, code labs and games that teach by doing.
+- **AI integrations:** adding AI where it saves people time.
+
+## For businesses
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Recurring invoicing for Odoo](https://github.com/wafa-lgtm/custom_contract_analytic) · **client project** | Puts each contract's analytic account on its invoices automatically, so a company can follow revenue per contract | Python, Odoo 18 |
+| [French e-invoicing check](https://github.com/wafa-lgtm/odoo-l10n-fr-einvoice-check) | Finds what would block electronic invoices, without changing any data | Python, Odoo 18 and 19 |
+| [Pocket Scanner](https://github.com/wafa-lgtm/pocket-scanner) · [open](https://wafa-lgtm.github.io/pocket-scanner/) | Scans and converts documents without uploading them to a processing server | JavaScript, Canvas, WebRTC |
+| [Wedding invitation](https://github.com/wafa-lgtm/invitation) · [open](https://wedding-invitation-doussas.web.app/) | An interactive mini-site for a wedding | Web, Firebase |
+
+## Learn something new
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="images/academy.png" alt="Cyber Security Academy screenshot"><br>
-<b>Cyber Security Academy</b> · not public yet<br>
-80 beginner lessons with a simulated Linux terminal, a code playground and games.<br>
-<sub>JavaScript, Web Workers, Pyodide, Playwright</sub>
+<a href="https://wafa-lgtm.github.io/"><img src="images/academy.png" alt="Teach Me Cybersecurity screenshot"></a><br>
+<b><a href="https://github.com/wafa-lgtm/wafa-lgtm.github.io">Teach Me Cybersecurity</a></b> · <a href="https://wafa-lgtm.github.io/">open it</a><br>
+Beginner lessons with a simulated Linux terminal, a code playground, games and a certification guide.<br>
+<sub>JavaScript, Web Workers, Pyodide</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://wafa-lgtm.github.io/dis-exam-revision/"><img src="images/dis.png" alt="Distributed information systems revision screenshot"></a><br>
-<b><a href="https://github.com/wafa-lgtm/dis-exam-revision">Distributed information systems revision</a></b> · <a href="https://wafa-lgtm.github.io/dis-exam-revision/">open it</a><br>
-Write Java or C, then run a server and a client side by side on a simulated network. Tests check each of the 14 missions.<br>
-<sub>JavaScript, parsing, interpreters, networking</sub>
+<a href="https://wafa-lgtm.github.io/shabaka/"><img src="images/shabaka.png" alt="Shabaka networking site screenshot"></a><br>
+<b><a href="https://github.com/wafa-lgtm/shabaka">Shabaka, networking</a></b> · <a href="https://wafa-lgtm.github.io/shabaka/">open it</a><br>
+From the first cable to a paid job. Plug cables, type Cisco commands and watch every packet travel. English and Arabic.<br>
+<sub>TypeScript, network simulator</sub>
 </td>
 </tr>
 <tr>
@@ -29,61 +45,46 @@ Vocabulary from B2 to C1, with levels, games, recorded voices and spaced review.
 <sub>JavaScript, service worker, Python for audio</sub>
 </td>
 <td width="50%" valign="top">
-<img src="images/web-dev.png" alt="Advanced web development revision screenshot"><br>
-<b>Advanced web development revision</b> · not public yet<br>
-JavaScript, jQuery, AJAX and PHP explained in short steps, with hints and solutions hidden until you try.<br>
-<sub>HTML, CSS, JavaScript, PHP, MySQL</sub>
+<a href="https://wafa-lgtm.github.io/dis-exam-revision/"><img src="images/dis.png" alt="Distributed information systems screenshot"></a><br>
+<b><a href="https://github.com/wafa-lgtm/dis-exam-revision">Distributed information systems</a></b> · <a href="https://wafa-lgtm.github.io/dis-exam-revision/">open it</a><br>
+Write Java or C, then run a server and a client side by side on a simulated network.<br>
+<sub>JavaScript, interpreters, networking</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://wafa-lgtm.github.io/pocket-scanner/"><img src="images/pocket-scanner.png" alt="Pocket Scanner screenshot"></a><br>
-<b><a href="https://github.com/wafa-lgtm/pocket-scanner">Pocket Scanner</a></b> · <a href="https://wafa-lgtm.github.io/pocket-scanner/">open it</a><br>
-Scan and convert documents without uploading them to a processing server. Saves to PDF, Word or JPG.<br>
-<sub>JavaScript, Canvas, IndexedDB, WebRTC</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://wafa-lgtm.github.io/ais-exam-revision/"><img src="images/ais.png" alt="Information systems revision screenshot"></a><br>
-<b><a href="https://github.com/wafa-lgtm/ais-exam-revision">Information systems revision</a></b> · <a href="https://wafa-lgtm.github.io/ais-exam-revision/">open it</a><br>
+<a href="https://wafa-lgtm.github.io/ais-exam-revision/"><img src="images/ais.png" alt="Administration of information systems screenshot"></a><br>
+<b><a href="https://github.com/wafa-lgtm/ais-exam-revision">Administration of information systems</a></b> · <a href="https://wafa-lgtm.github.io/ais-exam-revision/">open it</a><br>
 136 questions that explain every option, not just the right one, with diagrams to draw and compare.<br>
 <sub>JavaScript, SVG</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://wafa-lgtm.github.io/dss-exam-revision/"><img src="images/dss.png" alt="Decision support systems screenshot"></a><br>
+<b><a href="https://github.com/wafa-lgtm/dss-exam-revision">Decision support systems</a></b> · <a href="https://wafa-lgtm.github.io/dss-exam-revision/">open it</a><br>
+Move a slider and watch the decision change, then write the formulas in real Python inside the page.<br>
+<sub>JavaScript, Pyodide, pandas</sub>
 </td>
 </tr>
 </table>
 
-### More work
-
-| Project | What it does | Built with |
-|---|---|---|
-| **MoallemGrade** (not public yet) | Arabic desktop app that moves handwritten marks into teachers' Excel files | Python, Flask, Cloudflare Workers |
-| [Java Swing revision](https://github.com/wafa-lgtm/swing-exam-revision) · [open](https://wafa-lgtm.github.io/swing-exam-revision/) | Lessons, flashcards and code exercises for the Swing lab exam | JavaScript |
-| [French e-invoicing check](https://github.com/wafa-lgtm/odoo-l10n-fr-einvoice-check) | Read-only Odoo module that lists what would block electronic invoices | Python, Odoo |
+Also open to everyone: [Masar](https://wafa-lgtm.github.io/masar/) teaches Flutter in English and Arabic, and there are courses on [web development](https://wafa-lgtm.github.io/web-dev-exam-revision/) and [Java Swing](https://wafa-lgtm.github.io/swing-exam-revision/).
 
 ## How I work
 
-1. **Start from a real problem.** My revision sites cover modules from my own degree.
+1. **Start from a real problem.** I look at what stops people, then design around it.
 2. **Keep it simple to use.** Most of these projects open in a browser, with no account and nothing to install.
-3. **Test it.** MoallemGrade has 166 passing tests, and Wordtrail checks its own content and learning rules.
-4. **Improve it through use.** Running MoallemGrade outside development showed a firewall blocking phone uploads and hidden error messages. Both were fixed.
+3. **Test it.** I check the result before I share it, and I improve it when something fails or confuses people.
 
-My part is finding the problem, working out the solution and testing the result. Several of these projects were built with AI assistance.
+Several of these projects were built with AI assistance. My part is finding the problem, working out the solution and testing the result.
 
 ## Technical skills
 
-| Area | Used in the projects above |
+| Area | Used in my projects |
 |---|---|
-| Languages | JavaScript, Python, HTML, CSS |
-| Web | Offline web apps, Canvas, IndexedDB, Web Workers, WebRTC |
-| Back end and data | Flask, Cloudflare Workers, PHP and MySQL ([coursework](https://github.com/wafa-lgtm/Attendance-Management-System)) |
-| Business software | Odoo modules |
-| Testing and delivery | pytest, Playwright, GitHub Actions, GitHub Pages |
+| Front end | JavaScript, TypeScript, React, HTML, CSS, Canvas, 3D and animation |
+| Web apps | Offline apps, IndexedDB, Web Workers, WebRTC |
+| Business software | Odoo modules in Python |
+| Back end | Flask, Cloudflare Workers, Firebase, PHP and MySQL |
+| Testing and delivery | Playwright, pytest, GitHub Actions, GitHub Pages |
 
-## Interests
-
-Educational software, web engineering, business systems, networking and cybersecurity.
-
-## Education and activities
-
-- **University of Algiers 1:** computer science engineering, third year (L3 ISIL)
-- **Study tools for classmates:** revision sites for distributed systems, web development, information systems and Java Swing
-- **Sudaym:** founder
+I founded **Sudaym** and study computer science engineering at the University of Algiers 1.
